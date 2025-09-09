@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923468565280",
+    "project_id": "fitstream-2db4e",
+    "storage_bucket": "fitstream-2db4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923468565280:android:fcd13e0819bcad49d26545",
+        "android_client_info": {
+          "package_name": "com.fitstreammobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyEVU7547xXWQ5NjpezezfYXFUWq-vD3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

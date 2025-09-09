@@ -1,0 +1,15 @@
+{
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  
+  // Not working with react-native
+  // "compilerOptions": {
+  //   // "baseUrl": ".",
+  //   "paths": {
+  //     "@assets/*": ["../publicpublic/assets/*"]
+  //     // "@components": ["./components"],
+  //     // "@models": ["./models"],
+  //     // "@views": ["./views"],
+  //     // "@controllers": ["./controllers"],
+  //   }
+  // }
+}

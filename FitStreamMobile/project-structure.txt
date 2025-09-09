@@ -1,0 +1,78 @@
+.
+├── App.tsx
+├── Gemfile
+├── Gemfile.lock
+├── README.md
+├── __tests__
+│   └── App.test.tsx
+├── app.json
+├── babel.config.js
+├── components
+│   ├── Footer
+│   │   ├── Footer.tsx
+│   │   └── FooterStyles.ts
+│   ├── Header
+│   │   ├── Header.tsx
+│   │   └── HeaderStyles.ts
+│   ├── Layout
+│   │   └── Layout.tsx
+│   ├── LiveStream
+│   │   └── BroadcastComponents.tsx
+│   └── Others
+│       └── AppButton.tsx
+├── controllers
+│   ├── HealthData
+│   │   └── HealthDataController.ts
+│   ├── LiveStream
+│   │   └── BroadcastController.ts
+│   └── RealtimeInteraction
+│       └── RealtimeInteractionController.ts
+├── index.js
+├── jest.config.js
+├── metro.config.js
+├── models
+│   ├── HealthData
+│   │   ├── AppleHealthAdapter.ts
+│   │   ├── HealthDataObservable.ts
+│   │   └── HealthDataProvider.ts
+│   ├── LiveStream
+│   │   └── BroadcastModel.ts
+│   └── RealtimeInteraction
+│       ├── CloudPubSubService.ts
+│       ├── InteractionEvent.ts
+│       ├── RealtimePublisher.ts
+│       ├── RealtimeSubscriber.ts
+│       ├── Services
+│       └── Subscribers
+├── package-lock.json
+├── package.json
+├── patches
+│   └── rn-apple-healthkit+0.8.0.patch
+├── project-structure.txt
+├── public
+│   └── assets
+│       ├── heart.png
+│       ├── logo.png
+│       ├── notification.png
+│       ├── search.png
+│       └── speed.png
+├── style
+│   └── theme.ts
+├── tsconfig.json
+└── views
+    ├── Class
+    │   └── Class.tsx
+    ├── Example.tsx
+    ├── HealthData
+    │   └── HealthDataView.tsx
+    ├── HomeScreen.tsx
+    ├── HomeScreenStyles.ts
+    ├── LiveStream
+    │   ├── BroadcastScreen.tsx
+    │   └── ViewScreen.tsx
+    └── Profile
+        └── Profile.tsx
+
+27 directories, 47 files
+
+// run npx tree -I 'node_modules|\.git|ios|android' -L 3 > project-structure.txt
